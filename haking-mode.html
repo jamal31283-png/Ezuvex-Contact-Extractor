@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ezuvex Contact Extractor - Haking Mode</title>
+<link rel="stylesheet" href="/assets/haking-mode.css">
+</head>
+<body>
+<div class="matrix" id="matrix"></div>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark">EZ</div>
+    <div>
+      <h1>EZUVEX CONTACT EXTRACTOR <span>Haking Mode</span></h1>
+      <small>Same website advanced extractor page — Python API + JavaScript Engine + CSS Matrix UI</small>
+    </div>
+  </div>
+  <div class="nav-actions">
+    <span class="mode-pill">Python + JavaScript + CSS</span>
+    <a class="back" href="/">Back to Normal Mode</a>
+  </div>
+</header>
+
+<section class="hero">
+  <h2>Advanced <span>Contact Extraction</span> Engine</h2>
+  <p>This is the Haking Mode webpage inside Ezuvex Contact Extractor. The UI is JavaScript/CSS based and the extraction core is a Python Vercel serverless API. Paste any public website URL and it will search for emails, Facebook, and Instagram from the homepage plus contact/about/team/social pages.</p>
+</section>
+
+<main class="shell">
+  <section class="panel">
+    <div class="panel-head">Target Injector <small>Python extraction core</small></div>
+    <div class="panel-body">
+      <label for="urls">One URL per line</label>
+      <textarea id="urls" placeholder="example.com&#10;https://another-site.com"></textarea>
+
+      <div class="opts">
+        <label class="chk"><input type="checkbox" id="deepScan" checked> Deep scan contact/about/team/social pages</label>
+        <label class="chk"><input type="checkbox" id="serverMode" checked> Server-side Python fetch engine</label>
+      </div>
+
+      <div class="actions">
+        <button id="run">Initiate Haking Mode</button>
+        <button class="secondary" id="csv">Download CSV</button>
+        <button class="secondary" id="clear">Clear</button>
+      </div>
+
+      <div class="status-grid">
+        <div class="metric"><span>Targets</span><b id="mTargets">0</b></div>
+        <div class="metric"><span>Found emails</span><b id="mEmails">0</b></div>
+        <div class="metric"><span>Social hits</span><b id="mSocial">0</b></div>
+      </div>
+
+      <div class="code-dock">
+        <div class="code-card"><b>Python Core</b><pre id="pyCode"></pre></div>
+        <div class="code-card"><b>JavaScript Worker</b><pre id="jsCode"></pre></div>
+        <div class="code-card"><b>CSS Matrix</b><pre id="cssCode"></pre></div>
+      </div>
+
+      <div class="notice">Haking Mode uses server-side Python to reduce browser CORS limitations, then JavaScript renders results in this hacker-style interface.</div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">Live Operation Trace <small id="phase">standby</small></div>
+    <div class="panel-body">
+      <div class="terminal" id="terminal"></div>
+      <div class="result-wrap">
+        <table>
+          <thead>
+            <tr><th>Source URL</th><th>Email</th><th>Facebook</th><th>Instagram</th><th>Status</th></tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="/assets/haking-mode.js"></script>
+</body>
+</html>
